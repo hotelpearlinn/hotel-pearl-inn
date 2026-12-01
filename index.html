@@ -22,7 +22,16 @@ section{padding:72px 0}.soft{background:var(--cream)}.section-head{text-align:ce
 h2{font:clamp(2rem,4vw,3rem)/1.16 Georgia,serif;margin:9px 0 12px}.muted{color:var(--muted)}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}.about-photo{min-height:370px;background:url('images/reception.jpg') center/cover no-repeat;border-radius:4px}
 .statrow{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}.stat{padding:15px 20px;background:var(--cream);min-width:120px}.stat strong{display:block;font:1.5rem Georgia,serif;color:var(--gold)}
-.room-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.room{border:1px solid var(--line);background:white}.room img{width:100%;height:220px;object-fit:cover;display:block}.room div{padding:18px}.room h3{font:1.3rem Georgia,serif;margin:0 0 5px}.room p{color:var(--muted);font-size:.92rem;margin:0}
+.room-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tariff-wrap{margin-top:38px;background:#fff;border:1px solid var(--line);padding:26px}
+.tariff-title{text-align:center;margin:0 0 6px;font:1.8rem Georgia,serif}
+.tariff-sub{text-align:center;color:var(--muted);margin:0 0 20px;font-size:.9rem}
+.tariff-table{width:100%;border-collapse:collapse}
+.tariff-table th,.tariff-table td{padding:13px 14px;border-bottom:1px solid var(--line);text-align:left}
+.tariff-table th{background:var(--cream);font-size:.88rem}
+.tariff-table td:last-child,.tariff-table th:last-child{text-align:right;white-space:nowrap}
+.tariff-note{margin:18px 0 0;color:var(--muted);font-size:.9rem}
+.room{border:1px solid var(--line);background:white}.room img{width:100%;height:220px;object-fit:cover;display:block}.room div{padding:18px}.room h3{font:1.3rem Georgia,serif;margin:0 0 5px}.room p{color:var(--muted);font-size:.92rem;margin:0}
 .facilities{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.facility{padding:19px;background:white;border:1px solid var(--line);text-align:center}.facility strong{display:block;font-family:Georgia,serif}
 .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.gallery img{width:100%;height:190px;object-fit:cover;border-radius:3px}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.contact-card{border:1px solid var(--line);padding:26px;background:white}.contact-card h3{font:1.5rem Georgia,serif;margin:0 0 14px}.contact-card p{color:var(--muted);margin:10px 0}.contact-card b{color:var(--ink)}
@@ -46,12 +55,30 @@ footer{background:#263238;color:#eef0f0;text-align:center;padding:28px 0;font-si
 <p class="muted">Hotel Pearl Inn is located on the 1st Floor, beside Tarun Cinema and opposite Raymond Showroom, Station Road, Santra Badi, Durg, Chhattisgarh.</p>
 <p class="muted">Our newly renovated lodge offers 12 guest rooms and essential comforts for a pleasant stay.</p>
 <div class="statrow"><div class="stat"><strong>12</strong>Guest Rooms</div><div class="stat"><strong>11 AM</strong>Check-in</div><div class="stat"><strong>10 AM</strong>Check-out</div></div></div></div></section>
-<section class="soft" id="rooms"><div class="wrap"><div class="section-head"><div class="eyebrow">Rest easy</div><h2>Our Rooms</h2><p class="muted">A look at our rooms. Please contact us for current rates and availability.</p></div>
+<section class="soft" id="rooms"><div class="wrap"><div class="section-head"><div class="eyebrow">Rest easy</div><h2>Our Rooms</h2><p class="muted">Explore our room options and view the per-night tariff below.</p></div>
 <div class="room-grid">
 <article class="room"><img src="images/room-1.jpg" alt="Guest room at Hotel Pearl Inn"><div><h3>Comfortable Guest Rooms</h3><p>Clean, air-conditioned rooms with television and comfortable beds.</p></div></article>
 <article class="room"><img src="images/room-2.jpg" alt="Hotel Pearl Inn room interior"><div><h3>Relaxing Interiors</h3><p>Simple, welcoming spaces for your stay in Durg.</p></div></article>
 <article class="room"><img src="images/room-3.jpg" alt="Bed and room at Hotel Pearl Inn"><div><h3>Stay at Pearl Inn</h3><p>Contact our reception to enquire about room options.</p></div></article>
-</div></div></section>
+</div>
+<div class="tariff-wrap" id="tariff">
+  <h3 class="tariff-title">Room Tariff</h3>
+  <p class="tariff-sub">Per room, per night</p>
+  <table class="tariff-table">
+    <thead><tr><th>Room Category</th><th>Tariff / Night</th></tr></thead>
+    <tbody>
+      <tr><td>King Size Bed Standard Room (Bathroom Not Attached)</td><td>₹800</td></tr>
+      <tr><td>King Size Bed Standard Room (Bathroom Attached)</td><td>₹1,000</td></tr>
+      <tr><td>King Size Bed Deluxe Room (AC &amp; Bathroom Attached)</td><td>₹1,200</td></tr>
+      <tr><td>Twin Bed Premium Room (With AC)</td><td>₹1,500</td></tr>
+      <tr><td>Single Bed Standard Room</td><td>₹500</td></tr>
+      <tr><td>Single Bed Deluxe Room (Bathroom Attached)</td><td>₹600</td></tr>
+      <tr><td>Dormitory</td><td>₹300</td></tr>
+    </tbody>
+  </table>
+  <p class="tariff-note"><strong>Note:</strong> Tariff subject to availability. Tax details to be confirmed at the time of booking. Please contact reception for the applicable final amount.</p>
+</div>
+</div></section>
 <section id="facilities"><div class="wrap"><div class="section-head"><div class="eyebrow">For your comfort</div><h2>Facilities & Amenities</h2><p class="muted">Amenities available at Hotel Pearl Inn.</p></div>
 <div class="facilities">
 <div class="facility"><strong>Air Conditioning</strong>Comfort in your room</div><div class="facility"><strong>Wi-Fi</strong>Internet access</div><div class="facility"><strong>Television</strong>In-room TV</div><div class="facility"><strong>Geyser</strong>Hot water</div><div class="facility"><strong>Fire Safety</strong>Fire safety arrangements</div><div class="facility"><strong>Power Backup</strong>Inverter backup</div><div class="facility"><strong>24×7 Water</strong>Water availability</div><div class="facility"><strong>CCTV Security</strong>Camera surveillance</div><div class="facility"><strong>Reception</strong>Guest assistance</div>
